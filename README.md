@@ -9,6 +9,11 @@
   <img src="https://img.shields.io/badge/Интерфейс-адаптивный-2563eb?style=for-the-badge" alt="Адаптивный интерфейс">
 </p>
 
+## Презентация и запуск
+
+- [Посмотреть рекламную презентацию AI Designer](https://igorefimof.github.io/AI-Designer/promo.html)
+- [Открыть приложение](https://igorefimof.github.io/AI-Designer/)
+
 ## Возможности
 
 - **AI-анализ фотографии:** определение категории товара, цветовой палитры и подсказки по композиции.
